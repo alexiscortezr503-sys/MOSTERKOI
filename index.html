@@ -3284,50 +3284,14 @@ document.addEventListener('DOMContentLoaded', function() {
         }, 40);
     });
 
-    /* ── ESPORT CAROUSEL (1 demo + 5 vacias) ── */
+    /* ── ESPORT CAROUSEL (6 vacias, esport en pausa) ── */
     const esportStage = document.getElementById('esportStage');
     if (esportStage) {
         let esportIdx = 0;
         const cards = [];
 
-        // Tarjeta 1: demo completa (ALEXIS)
-        const demo = players['alex-founder'];
-        const demoCard = document.createElement('div');
-        demoCard.className = 'esport-flip active';
-        demoCard.innerHTML = `
-            <div class="esport-inner">
-                <div class="esport-front">
-                    <img src="${demo.foto}" class="esport-poster-img" alt="ALEXIS">
-                    <span class="esport-flag-corner"><svg viewBox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="3" height="2" fill="#0F47AF"/><rect y="0.667" width="3" height="0.667" fill="#fff"/></svg></span>
-                    <div class="esport-poster-overlay">
-                        <div class="esport-poster-name">
-                            <div class="esport-realname">ALEXIS</div>
-                        </div>
-                        <div class="esport-poster-meta">
-                            <span class="esport-tag">${demo.name}</span>
-                            <span class="esport-uid">ID: ${demo.uid}</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="esport-back">
-                    <img src="banners/banner06.png" class="esport-poster-img" alt="Personaje">
-                    <div class="esport-poster-overlay">
-                        <div class="esport-poster-name">
-                            <span class="esport-role-badge">SUPORT IGL</span>
-                            <span class="esport-char-name">Blast</span>
-                        </div>
-                        <div class="esport-poster-meta">
-                            <div class="esport-abilities"><strong>Pasiva:</strong> Granada de Grafitti<br><strong>Activa:</strong> Granada de fragmentación</div>
-                        </div>
-                    </div>
-                </div>
-            </div>`;
-        demoCard.addEventListener('click', () => demoCard.classList.toggle('flipped'));
-        esportStage.appendChild(demoCard);
-        cards.push(demoCard);
-
-        // Tarjetas 2-6: vacias
-        for (let i = 0; i < 5; i++) {
+        // 6 tarjetas vacias (esport en pausa)
+        for (let i = 0; i < 6; i++) {
             const empty = document.createElement('div');
             empty.className = 'esport-flip';
             empty.innerHTML = `
